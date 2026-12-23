@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0",
+  "examples": [
+    {
+      "usage_event_id": "evt-9f4b0f3c",
+      "event_time": "2026-12-22T14:05:12.384Z",
+      "transaction_id": "txn-2e7f0a91",
+      "attempt_id": "att-01",
+      "trace_id": "trace-4d93a",
+      "transaction_type": "monetary",
+      "flow": "payment",
+      "status": "success",
+      "account_id": "123456789012",
+      "region": "us-east-1",
+      "environment": "prod",
+      "service": "payments-api",
+      "aws_service": "AWSLambda",
+      "resource_id": "arn:aws:lambda:us-east-1:123456789012:function:authorize-payment",
+      "operation": "Invoke",
+      "usage": {"requests": 1, "billed_duration_ms": 180, "configured_memory_mb": 512, "gb_seconds": 0.09},
+      "quality": "measured"
+    },
+    {
+      "usage_event_id": "evt-18c1b0e4",
+      "event_time": "2026-12-22T14:05:12.550Z",
+      "transaction_id": "txn-2e7f0a91",
+      "attempt_id": "att-01",
+      "trace_id": "trace-4d93a",
+      "transaction_type": "monetary",
+      "flow": "payment",
+      "status": "queued",
+      "account_id": "123456789012",
+      "region": "us-east-1",
+      "environment": "prod",
+      "service": "payments-api",
+      "aws_service": "AmazonSQS",
+      "resource_id": "arn:aws:sqs:us-east-1:123456789012:payment-events",
+      "operation": "SendMessage",
+      "usage": {"requests": 1, "payload_bytes": 640},
+      "quality": "measured"
+    },
+    {
+      "usage_event_id": "evt-7d301a6f",
+      "event_time": "2026-12-22T14:07:00.000Z",
+      "transaction_id": "txn-53b6f142",
+      "attempt_id": "att-02",
+      "trace_id": "trace-986de",
+      "transaction_type": "non_monetary",
+      "flow": "onboarding",
+      "status": "retry",
+      "account_id": "123456789012",
+      "region": "us-east-1",
+      "environment": "prod",
+      "service": "onboarding-api",
+      "aws_service": "AmazonRDS",
+      "resource_id": "arn:aws:rds:us-east-1:123456789012:cluster:deuna-shared",
+      "operation": "AuroraPostgreSQLWorkload",
+      "usage": {"weighted_work_units": 1.8, "queries_observed": 3},
+      "quality": "estimated"
+    }
+  ]
+}

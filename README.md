@@ -1,6 +1,6 @@
 # Prueba técnica DevSu
 
-Este repositorio reúne los entregables de cuatro tareas. Por ahora solo está disponible la consigna de la tarea 1.
+Este repositorio reúne los entregables de cuatro tareas. Están desarrolladas las tareas 1 y 2; las restantes se agregarán cuando se conozcan sus consignas.
 
 ## Estado
 
@@ -11,11 +11,18 @@ Este repositorio reúne los entregables de cuatro tareas. Por ahora solo está d
 ```text
 IAC-AWS-DEVSU/
 ├── README.md
-└── Tarea-01-Monitoreo-ECS/
-    ├── design/Pseudocodigo_Deteccion.md
-    ├── docs/diagramas/          # Fuentes editables .drawio
-    ├── docs/entregables/        # Documento y matriz
-    └── examples/Eventos_Alertas.json
+├── Tarea-01-Monitoreo-ECS/
+│   ├── design/Pseudocodigo_Deteccion.md
+│   ├── docs/diagramas/
+│   ├── docs/entregables/
+│   └── examples/Eventos_Alertas.json
+└── Tarea-02-Costeo-Transacciones/
+    ├── Propuesta_Tecnica_Costeo_Transacciones.md
+    ├── Pipeline_Calculo.md
+    ├── Modelo_Evento_Consumo.json
+    ├── Reglas_Atribucion.xlsx
+    ├── Diagrama_Arquitectura.drawio
+    └── Dashboard_Costeo.drawio
 ```
 
 ## Tareas
@@ -23,8 +30,8 @@ IAC-AWS-DEVSU/
 | Tarea | Tema | Estado |
 |---|---|---|
 | 1 | Monitoreo del máximo de tareas en ECS | Propuesta de diseño |
-| 2 | Pendiente de consigna | Pendiente |
+| 2 | Costeo por tipo de transacción | Propuesta de diseño |
 | 3 | Pendiente de consigna | Pendiente |
 | 4 | Pendiente de consigna | Pendiente |
 
-Las tareas 2, 3 y 4 se agregarán cuando se conozcan sus consignas. Los archivos actuales son exclusivamente de la tarea 1.
+Las tareas 3 y 4 se agregarán cuando se conozcan sus consignas.
