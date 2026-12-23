@@ -1,0 +1,11 @@
+.DS_Store
+Thumbs.db
+~$*.docx
+~$*.xlsx
+*.tmp
+*.bak
+__pycache__/
+.venv/
+.terraform/
+*.tfstate
+*.tfstate.*

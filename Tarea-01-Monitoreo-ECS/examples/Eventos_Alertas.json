@@ -1,0 +1,127 @@
+{
+  "events": [
+    {
+      "schema_version": "1.0",
+      "event_type": "ecs.capacity.state_change",
+      "event_id": "example-near_limit-001",
+      "observed_at": "2026-12-22T10:05:00Z",
+      "window_start": "2026-12-22T10:00:00Z",
+      "window_end": "2026-12-22T10:05:00Z",
+      "source": "deuna.ecs.capacity-monitor",
+      "account_id": "123456789012",
+      "region": "us-east-1",
+      "environment": "prod",
+      "cluster": "deuna-main",
+      "service": "payments-api",
+      "resource_id": "service/deuna-main/payments-api",
+      "incident_key": "123456789012/us-east-1/prod/deuna-main/payments-api/max-capacity",
+      "state": "NEAR_LIMIT",
+      "severity": "warning",
+      "reason_code": "CAPACITY_HEADROOM_LOW",
+      "task_counts": {
+        "minimum": 2,
+        "maximum": 10,
+        "desired": 9,
+        "running": 9,
+        "pending": 0
+      },
+      "utilization_pct": {
+        "cpu": 54,
+        "memory": 49
+      },
+      "thresholds": {
+        "pressure_pct": 60,
+        "near_capacity_pct": 90,
+        "critical_minutes": 5
+      },
+      "diagnostics": {
+        "scale_out_suspended": false,
+        "data_quality": "complete",
+        "source_event_id": null
+      },
+      "message": "payments-api: NEAR_LIMIT"
+    },
+    {
+      "schema_version": "1.0",
+      "event_type": "ecs.capacity.state_change",
+      "event_id": "example-critical-001",
+      "observed_at": "2026-12-22T10:05:00Z",
+      "window_start": "2026-12-22T10:00:00Z",
+      "window_end": "2026-12-22T10:05:00Z",
+      "source": "deuna.ecs.capacity-monitor",
+      "account_id": "123456789012",
+      "region": "us-east-1",
+      "environment": "prod",
+      "cluster": "deuna-main",
+      "service": "payments-api",
+      "resource_id": "service/deuna-main/payments-api",
+      "incident_key": "123456789012/us-east-1/prod/deuna-main/payments-api/max-capacity",
+      "state": "CRITICAL",
+      "severity": "critical",
+      "reason_code": "MAX_WITH_SUSTAINED_PRESSURE",
+      "task_counts": {
+        "minimum": 2,
+        "maximum": 10,
+        "desired": 10,
+        "running": 10,
+        "pending": 0
+      },
+      "utilization_pct": {
+        "cpu": 78,
+        "memory": 66
+      },
+      "thresholds": {
+        "pressure_pct": 60,
+        "near_capacity_pct": 90,
+        "critical_minutes": 5
+      },
+      "diagnostics": {
+        "scale_out_suspended": false,
+        "data_quality": "complete",
+        "source_event_id": null
+      },
+      "message": "payments-api: CRITICAL"
+    },
+    {
+      "schema_version": "1.0",
+      "event_type": "ecs.capacity.state_change",
+      "event_id": "example-recovered-001",
+      "observed_at": "2026-12-22T10:05:00Z",
+      "window_start": "2026-12-22T10:00:00Z",
+      "window_end": "2026-12-22T10:05:00Z",
+      "source": "deuna.ecs.capacity-monitor",
+      "account_id": "123456789012",
+      "region": "us-east-1",
+      "environment": "prod",
+      "cluster": "deuna-main",
+      "service": "payments-api",
+      "resource_id": "service/deuna-main/payments-api",
+      "incident_key": "123456789012/us-east-1/prod/deuna-main/payments-api/max-capacity",
+      "state": "RECOVERED",
+      "severity": "info",
+      "reason_code": "PRESSURE_AND_CAPACITY_CLEARED",
+      "task_counts": {
+        "minimum": 2,
+        "maximum": 10,
+        "desired": 8,
+        "running": 8,
+        "pending": 0
+      },
+      "utilization_pct": {
+        "cpu": 43,
+        "memory": 40
+      },
+      "thresholds": {
+        "pressure_pct": 60,
+        "near_capacity_pct": 90,
+        "critical_minutes": 5
+      },
+      "diagnostics": {
+        "scale_out_suspended": false,
+        "data_quality": "complete",
+        "source_event_id": null
+      },
+      "message": "payments-api: RECOVERED"
+    }
+  ]
+}
