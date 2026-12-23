@@ -7,25 +7,25 @@
         <mxCell id="n0" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eef5fb;strokeColor=#627d98;fontColor=#172b4d;fontSize=16;" value="Cuenta / Región AWS" vertex="1">
           <mxGeometry height="590" width="1250" x="40" y="40" as="geometry" />
         </mxCell>
-        <mxCell id="n1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffd28c;strokeColor=#627d98;fontColor=#172b4d;fontSize=16;" value="Amazon ECS Servicios existentes" vertex="1">
+        <mxCell id="n1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffd28c;strokeColor=#627d98;fontColor=#172b4d;fontSize=16;align=left;spacingLeft=58;" value="Amazon ECS Servicios existentes" vertex="1">
           <mxGeometry height="80" width="210" x="100" y="150" as="geometry" />
         </mxCell>
-        <mxCell id="n2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffd28c;strokeColor=#627d98;fontColor=#172b4d;fontSize=16;" value="Application Auto Scaling Límites min/max" vertex="1">
+        <mxCell id="n2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffd28c;strokeColor=#627d98;fontColor=#172b4d;fontSize=16;align=left;spacingLeft=58;" value="Application Auto Scaling Límites min/max" vertex="1">
           <mxGeometry height="80" width="210" x="100" y="300" as="geometry" />
         </mxCell>
-        <mxCell id="n3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffd28c;strokeColor=#627d98;fontColor=#172b4d;fontSize=16;" value="CloudWatch Metrics CPU / memoria" vertex="1">
+        <mxCell id="n3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffd28c;strokeColor=#627d98;fontColor=#172b4d;fontSize=16;align=left;spacingLeft=58;" value="CloudWatch Metrics CPU / memoria" vertex="1">
           <mxGeometry height="80" width="210" x="100" y="450" as="geometry" />
         </mxCell>
-        <mxCell id="n4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#a7d5f2;strokeColor=#627d98;fontColor=#172b4d;fontSize=16;" value="EventBridge Eventos + horario" vertex="1">
+        <mxCell id="n4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#a7d5f2;strokeColor=#627d98;fontColor=#172b4d;fontSize=16;align=left;spacingLeft=58;" value="EventBridge Eventos + horario" vertex="1">
           <mxGeometry height="80" width="210" x="400" y="150" as="geometry" />
         </mxCell>
-        <mxCell id="n5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#a7d5f2;strokeColor=#627d98;fontColor=#172b4d;fontSize=16;" value="AWS Lambda Evaluador" vertex="1">
+        <mxCell id="n5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#a7d5f2;strokeColor=#627d98;fontColor=#172b4d;fontSize=16;align=left;spacingLeft=58;" value="AWS Lambda Evaluador" vertex="1">
           <mxGeometry height="90" width="210" x="700" y="285" as="geometry" />
         </mxCell>
-        <mxCell id="n6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#a7d5f2;strokeColor=#627d98;fontColor=#172b4d;fontSize=16;" value="Amazon DynamoDB Estado" vertex="1">
+        <mxCell id="n6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#a7d5f2;strokeColor=#627d98;fontColor=#172b4d;fontSize=16;align=left;spacingLeft=58;" value="Amazon DynamoDB Estado" vertex="1">
           <mxGeometry height="80" width="210" x="1000" y="160" as="geometry" />
         </mxCell>
-        <mxCell id="n7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#a7d5f2;strokeColor=#627d98;fontColor=#172b4d;fontSize=16;" value="CloudWatch Logs JSON estructurado" vertex="1">
+        <mxCell id="n7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#a7d5f2;strokeColor=#627d98;fontColor=#172b4d;fontSize=16;align=left;spacingLeft=58;" value="CloudWatch Logs JSON estructurado" vertex="1">
           <mxGeometry height="80" width="210" x="1000" y="400" as="geometry" />
         </mxCell>
         <mxCell id="n8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#c5e9cb;strokeColor=#627d98;fontColor=#172b4d;fontSize=16;" value="Dynatrce - DataDog Dashboard / alertas" vertex="1">
@@ -54,6 +54,27 @@
             <mxPoint x="390" y="336" as="sourcePoint" />
             <mxPoint x="780" y="330" as="targetPoint" />
           </mxGeometry>
+        </mxCell>
+        <mxCell id="awsicon_n2" parent="1" vertex="1" value="" style="shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.application_auto_scaling;fillColor=#E7157B;aspect=fixed;strokeColor=none;verticalLabelPosition=bottom;html=1;">
+          <mxGeometry x="108" y="308" width="42" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="awsicon_n3" parent="1" vertex="1" value="" style="shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.cloudwatch_2;fillColor=#E7157B;aspect=fixed;strokeColor=none;verticalLabelPosition=bottom;html=1;">
+          <mxGeometry x="108" y="458" width="42" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="awsicon_n5" parent="1" vertex="1" value="" style="shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.lambda;fillColor=#ED7100;aspect=fixed;strokeColor=none;verticalLabelPosition=bottom;html=1;">
+          <mxGeometry x="708" y="293" width="42" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="awsicon_n1" parent="1" vertex="1" value="" style="shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.ecs;fillColor=#ED7100;aspect=fixed;strokeColor=none;verticalLabelPosition=bottom;html=1;">
+          <mxGeometry x="108" y="158" width="42" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="awsicon_n4" parent="1" vertex="1" value="" style="shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.eventbridge;fillColor=#E7157B;aspect=fixed;strokeColor=none;verticalLabelPosition=bottom;html=1;">
+          <mxGeometry x="408" y="158" width="42" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="awsicon_n7" parent="1" vertex="1" value="" style="shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.cloudwatch_2;fillColor=#E7157B;aspect=fixed;strokeColor=none;verticalLabelPosition=bottom;html=1;">
+          <mxGeometry x="1008" y="408" width="42" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="awsicon_n6" parent="1" vertex="1" value="" style="shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.dynamodb;fillColor=#C925D1;aspect=fixed;strokeColor=none;verticalLabelPosition=bottom;html=1;">
+          <mxGeometry x="1008" y="168" width="42" height="42" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>

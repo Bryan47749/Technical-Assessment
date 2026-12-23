@@ -1,7 +1,44 @@
-<?xml version="1.0" encoding="UTF-8"?><mxfile host="app.diagrams.net"><diagram name="05_Dashboard_Observabilidad"><mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1650" pageHeight="730"><root><mxCell id="0"/><mxCell id="1" parent="0"/><mxCell id="n0" value="Filtros: Cuenta | Ambiente | Región | Clúster | Servicio" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#183153;strokeColor=#627d98;fontColor=#ffffff;fontSize=16;" vertex="1" parent="1"><mxGeometry x="40" y="35" width="1510" height="55" as="geometry"/></mxCell><mxCell id="n1" value="500 servicios" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#a7d5f2;strokeColor=#627d98;fontColor=#172b4d;fontSize=16;" vertex="1" parent="1"><mxGeometry x="50" y="125" width="210" height="85" as="geometry"/></mxCell><mxCell id="n2" value="420 normales" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#c5e9cb;strokeColor=#627d98;fontColor=#172b4d;fontSize=16;" vertex="1" parent="1"><mxGeometry x="300" y="125" width="210" height="85" as="geometry"/></mxCell><mxCell id="n3" value="42 próximos" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe7a8;strokeColor=#627d98;fontColor=#172b4d;fontSize=16;" vertex="1" parent="1"><mxGeometry x="550" y="125" width="210" height="85" as="geometry"/></mxCell><mxCell id="n4" value="25 máximo" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffd28c;strokeColor=#627d98;fontColor=#172b4d;fontSize=16;" vertex="1" parent="1"><mxGeometry x="800" y="125" width="210" height="85" as="geometry"/></mxCell><mxCell id="n5" value="13 críticos" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffb1a8;strokeColor=#627d98;fontColor=#172b4d;fontSize=16;" vertex="1" parent="1"><mxGeometry x="1050" y="125" width="210" height="85" as="geometry"/></mxCell><mxCell id="n6" value="Último barrido: 1 min" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#a7d5f2;strokeColor=#627d98;fontColor=#172b4d;fontSize=16;" vertex="1" parent="1"><mxGeometry x="1300" y="125" width="240" height="85" as="geometry"/></mxCell><mxCell id="n7" value="Capacidad por servicio
-payments-api 10/10 100 % | CPU 78 % | MEM 66 %
-orders-api 9/10 90 % | CPU 57 % | MEM 48 %
-users-api 4/12 33 % | CPU 35 % | MEM 42 %" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#627d98;fontColor=#172b4d;fontSize=16;" vertex="1" parent="1"><mxGeometry x="50" y="260" width="720" height="280" as="geometry"/></mxCell><mxCell id="n8" value="Alertas activas
-CRÍTICO payments-api · 18 min
-MÁXIMO checkout-api · 7 min
-PRÓXIMO orders-api · 4 min" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#627d98;fontColor=#172b4d;fontSize=16;" vertex="1" parent="1"><mxGeometry x="820" y="260" width="720" height="280" as="geometry"/></mxCell><mxCell id="n9" value="Historial: cambios de capacidad y configuración" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eef5fb;strokeColor=#627d98;fontColor=#172b4d;fontSize=16;" vertex="1" parent="1"><mxGeometry x="50" y="590" width="1490" height="95" as="geometry"/></mxCell></root></mxGraphModel></diagram></mxfile>
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net">
+  <diagram name="05_Dashboard_Observabilidad">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1650" pageHeight="730">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="n0" value="Filtros: Cuenta | Ambiente | Región | Clúster | Servicio" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#183153;strokeColor=#627d98;fontColor=#ffffff;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="40" y="35" width="1510" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="n1" value="500 servicios" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#a7d5f2;strokeColor=#627d98;fontColor=#172b4d;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="50" y="125" width="210" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="n2" value="420 normales" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#c5e9cb;strokeColor=#627d98;fontColor=#172b4d;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="300" y="125" width="210" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="n3" value="42 próximos" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe7a8;strokeColor=#627d98;fontColor=#172b4d;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="550" y="125" width="210" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="n4" value="25 máximo" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffd28c;strokeColor=#627d98;fontColor=#172b4d;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="800" y="125" width="210" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="n5" value="13 críticos" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffb1a8;strokeColor=#627d98;fontColor=#172b4d;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="1050" y="125" width="210" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="n6" value="Último barrido: 1 min" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#a7d5f2;strokeColor=#627d98;fontColor=#172b4d;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="1300" y="125" width="240" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="n7" value="Capacidad por servicio payments-api 10/10 100 % | CPU 78 % | MEM 66 % orders-api 9/10 90 % | CPU 57 % | MEM 48 % users-api 4/12 33 % | CPU 35 % | MEM 42 %" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#627d98;fontColor=#172b4d;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="50" y="260" width="720" height="280" as="geometry" />
+        </mxCell>
+        <mxCell id="n8" value="Alertas activas CRÍTICO payments-api · 18 min MÁXIMO checkout-api · 7 min PRÓXIMO orders-api · 4 min" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#627d98;fontColor=#172b4d;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="820" y="260" width="720" height="280" as="geometry" />
+        </mxCell>
+        <mxCell id="n9" value="Historial: cambios de capacidad y configuración" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eef5fb;strokeColor=#627d98;fontColor=#172b4d;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="50" y="590" width="1490" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="awsicon_ecs_context" parent="1" vertex="1" value="Amazon ECS" style="shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.ecs;fillColor=#ED7100;aspect=fixed;strokeColor=none;verticalLabelPosition=bottom;html=1;fontSize=13;">
+          <mxGeometry x="1480" y="40" width="48" height="48" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
