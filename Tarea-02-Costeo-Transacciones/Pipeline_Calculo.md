@@ -43,4 +43,4 @@ Una ejecución diaria es suficiente para reportes financieros; un cálculo provi
 
 ## Operación con Terraform
 
-La propuesta se gestionaría con Terraform: exportación CUR, buckets y políticas, catálogo de Athena, ejecución programada, rol IAM de lectura/escritura acotada y configuración de retención/cifrado. Este entregable documenta el diseño; no crea recursos ni código Terraform.
+La propuesta se gestionaría con Terraform: exportación CUR, buckets y políticas, catálogo de Athena, ejecución programada, rol IAM de lectura/escritura acotada y configuración de retención/cifrado.
